@@ -362,6 +362,145 @@ const CONTENT: Record<Language, I18nContent> = {
       },
     ],
   },
+  es: {
+    hubTitlePrefix: 'The Gastronomic',
+    hubTitleAccent: 'Hub',
+    hubSubtitle:
+      'Cuatro almas, un único destino. Elige la experiencia gastronómica que deseas vivir hoy.',
+    hubFooter: 'Beta 0.0.1 • Proyecto Gastronomic Hub',
+    backToHub: 'Volver al Hub',
+    bookTable: 'Reservar Mesa',
+    hoursTitle: 'Horarios',
+    hoursValue: 'Lun - Dom: 12:00 - 23:00',
+    locationTitle: 'Ubicación',
+    locationValue: 'Via del Gusto, 42 - Roma',
+    contactTitle: 'Contacto',
+    contactValue: '+39 06 123 4567',
+    specialtiesHeading: 'Especialidades de la Casa',
+    themeFooter: '© 2026 The Gastronomic Hub • Beta 0.0.1 • Todos los derechos reservados',
+    themes: [
+      {
+        id: 'pizzeria',
+        title: 'Pizzeria Bella Napoli',
+        subtitle: 'Vibrante y Tradicional',
+        description:
+          'El corazón palpitante de la tradición. Pizza al horno de leña, ingredientes frescos y un ambiente que celebra la alegría de compartir.',
+        icon: Pizza,
+        image:
+          'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Margherita Verace DOP',
+            description:
+              'Tomate San Marzano DOP, mozzarella de búfala de Campania, albahaca fresca y aceite de oliva virgen extra.',
+            price: '€14,00',
+          },
+          {
+            name: 'Diavola del Vesubio',
+            description:
+              'Salami picante artesanal, fior di latte de Agerola, guindilla calabresa y miel cítrica.',
+            price: '€18,00',
+          },
+          {
+            name: 'Oro de Pistacho de Bronte',
+            description:
+              'Crema de pistacho de Bronte, mortadela de Bolonia IGP, burrata fresca y crujiente de pistacho tostado.',
+            price: '€20,00',
+          },
+        ],
+      },
+      {
+        id: 'tavola-calda',
+        title: 'Fast & Good',
+        subtitle: 'Práctico y Rápido',
+        description:
+          'La solución ideal para tu pausa del mediodía. Platos calientes listos en pocos minutos, sin renunciar al sabor de la cocina casera.',
+        icon: UtensilsCrossed,
+        image:
+          'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Lasaña Tradicional Express',
+            description:
+              'Láminas de pasta fresca al huevo, ragú boloñés a fuego lento, bechamel cremosa y Parmigiano de 24 meses.',
+            price: '€12,00',
+          },
+          {
+            name: 'Bowl Mediterráneo Gourmet',
+            description:
+              'Espelta ecológica, salmón sellado, aguacate, tomates cherry confitados, aceitunas taggiasche y aliño de limón.',
+            price: '€14,00',
+          },
+          {
+            name: 'Pollo Crujiente a las Hierbas',
+            description:
+              'Filete de pollo de corral empanado con hierbas aromáticas, servido con patatitas asadas al romero.',
+            price: '€13,00',
+          },
+        ],
+      },
+      {
+        id: 'standard',
+        title: 'Trattoria da Nonna',
+        subtitle: 'Acogedor y Familiar',
+        description:
+          'Un refugio de sabores auténticos. Donde cada receta cuenta una historia y cada invitado forma parte de nuestra gran familia.',
+        icon: Home,
+        image:
+          'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Tagliatelle al Ragú Antiguo',
+            description:
+              'Pasta artesanal estirada a rodillo con ragú de carne de domingo cocinado a fuego lento durante seis horas.',
+            price: '€18,00',
+          },
+          {
+            name: 'Ossobuco a la Milanesa',
+            description:
+              'Tierno jarrete de ternera estofado servido con risotto cremoso al azafrán en hebras.',
+            price: '€24,00',
+          },
+          {
+            name: 'Tiramisú Clásico de la Casa',
+            description:
+              'Bizcochos artesanales, crema de mascarpone fresca, café espresso recién hecho y cacao amargo.',
+            price: '€10,00',
+          },
+        ],
+      },
+      {
+        id: 'luxury',
+        title: "L'Essenza",
+        subtitle: 'Elegante y Minimalista',
+        description:
+          'Un viaje sensorial de alta cocina. Minimalismo estético e investigación gastronómica se funden en una experiencia inolvidable.',
+        icon: Sparkles,
+        image:
+          'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Vieiras, Oro y Caviar',
+            description:
+              'Vieiras selladas, espuma de tupinambo, caviar Royal Oscietra y lámina de oro de 24k.',
+            price: '€45,00',
+          },
+          {
+            name: 'Risotto Absoluto de Trufa Blanca',
+            description:
+              'Arroz Carnaroli reserva, mantequilla alpina ahumada, reducción de Barolo y trufa blanca de Alba.',
+            price: '€55,00',
+          },
+          {
+            name: 'Wagyu A5 y Humo del Bosque',
+            description:
+              'Lomo de Wagyu Miyazaki A5, jugo de arándanos silvestres fermentados y texturas de raíces de invierno.',
+            price: '€75,00',
+          },
+        ],
+      },
+    ],
+  },
   th: {
     hubTitlePrefix: 'ศูนย์รวม',
     hubTitleAccent: 'ศาสตร์แห่งอาหาร',
