@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 
 type Theme = 'landing' | 'pizzeria' | 'tavola-calda' | 'standard' | 'luxury';
-type Language = 'it' | 'en' | 'es' | 'th';
+type Language = 'it' | 'en' | 'es' | 'fr' | 'th';
 
 const LANG_INFO: Record<Language, { code: string; flag: string; alt: string; nextLabel: string }> = {
   it: {
@@ -39,6 +39,12 @@ const LANG_INFO: Record<Language, { code: string; flag: string; alt: string; nex
     code: 'ES',
     flag: 'https://flagcdn.com/w40/es.png',
     alt: 'Español',
+    nextLabel: 'Passer en Français',
+  },
+  fr: {
+    code: 'FR',
+    flag: 'https://flagcdn.com/w40/fr.png',
+    alt: 'Français',
     nextLabel: 'เปลี่ยนเป็นภาษาไทย (Switch to Thai)',
   },
   th: {
@@ -501,6 +507,145 @@ const CONTENT: Record<Language, I18nContent> = {
       },
     ],
   },
+  fr: {
+    hubTitlePrefix: 'The Gastronomic',
+    hubTitleAccent: 'Hub',
+    hubSubtitle:
+      'Quatre âmes, une seule destination. Choisissez l’expérience culinaire que vous souhaitez vivre aujourd’hui.',
+    hubFooter: 'Beta 0.0.1 • Projet Gastronomic Hub',
+    backToHub: 'Retour au Hub',
+    bookTable: 'Réserver une Table',
+    hoursTitle: 'Horaires',
+    hoursValue: 'Lun - Dim : 12h00 - 23h00',
+    locationTitle: 'Adresse',
+    locationValue: 'Via del Gusto, 42 - Rome',
+    contactTitle: 'Contact',
+    contactValue: '+39 06 123 4567',
+    specialtiesHeading: 'Spécialités de la Maison',
+    themeFooter: '© 2026 The Gastronomic Hub • Beta 0.0.1 • Tous droits réservés',
+    themes: [
+      {
+        id: 'pizzeria',
+        title: 'Pizzeria Bella Napoli',
+        subtitle: 'Vibrante & Populaire',
+        description:
+          'Le cœur battant de la tradition. Pizza cuite au feu de bois, ingrédients frais et ambiance conviviale célébrant la joie d’être ensemble.',
+        icon: Pizza,
+        image:
+          'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Margherita Verace AOP',
+            description:
+              'Tomates San Marzano AOP, mozzarella di bufala de Campanie, basilic frais et huile d’olive vierge extra.',
+            price: '€14,00',
+          },
+          {
+            name: 'Diavola du Vésuve',
+            description:
+              'Salami piquant artisanal, fior di latte d’Agerola, piment de Calabre et miel d’agrumes.',
+            price: '€18,00',
+          },
+          {
+            name: 'Or de Pistache de Bronte',
+            description:
+              'Crème de pistache de Bronte, mortadelle de Bologne IGP, burrata fraîche et éclats de pistache torréfiée.',
+            price: '€20,00',
+          },
+        ],
+      },
+      {
+        id: 'tavola-calda',
+        title: 'Fast & Good',
+        subtitle: 'Pratique & Rapide',
+        description:
+          'La solution idéale pour votre pause déjeuner. Plats chauds prêts en quelques minutes sans renoncer au goût de la cuisine maison.',
+        icon: UtensilsCrossed,
+        image:
+          'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Lasagnes Traditionnelles Express',
+            description:
+              'Feuilles de pâtes fraîches aux œufs, ragù bolognais mijoté, béchamel onctueuse et Parmigiano 24 mois.',
+            price: '€12,00',
+          },
+          {
+            name: 'Bowl Méditerranéen Gourmet',
+            description:
+              'Épeautre bio, saumon snacké, avocat, tomates cerises confites, olives taggiasche et vinaigrette au citron.',
+            price: '€14,00',
+          },
+          {
+            name: 'Poulet Croustillant aux Herbes',
+            description:
+              'Filet de poulet fermier pané aux herbes aromatiques, servi avec pommes de terre rôties au romarin.',
+            price: '€13,00',
+          },
+        ],
+      },
+      {
+        id: 'standard',
+        title: 'Trattoria da Nonna',
+        subtitle: 'Chaleureuse & Familiale',
+        description:
+          'Un refuge de saveurs authentiques où chaque recette raconte une histoire et chaque convive fait partie de la famille.',
+        icon: Home,
+        image:
+          'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Tagliatelles au Ragù d’Antan',
+            description:
+              'Pâtes artisanales étirées au rouleau, servies avec un ragù du dimanche mijoté pendant six heures.',
+            price: '€18,00',
+          },
+          {
+            name: 'Ossobuco à la Milanaise',
+            description:
+              'Jarret de veau fondant mijoté longuement, accompagné d’un risotto crémeux au safran.',
+            price: '€24,00',
+          },
+          {
+            name: 'Tiramisù Classique de la Maison',
+            description:
+              'Biscuits cuillère artisanaux, crème mascarpone fraîche, espresso et cacao amer.',
+            price: '€10,00',
+          },
+        ],
+      },
+      {
+        id: 'luxury',
+        title: "L'Essenza",
+        subtitle: 'Élégante & Minimaliste',
+        description:
+          'Un voyage sensoriel d’exception. Minimalisme esthétique et recherche gastronomique se fondent en une expérience mémorable.',
+        icon: Sparkles,
+        image:
+          'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1000',
+        dishes: [
+          {
+            name: 'Saint-Jacques, Or & Caviar',
+            description:
+              'Noix de Saint-Jacques saisies, écume de topinambour, caviar Royal Oscietra et feuille d’or 24k.',
+            price: '€45,00',
+          },
+          {
+            name: 'Risotto Absolu à la Truffe Blanche',
+            description:
+              'Riz Carnaroli réserve, beurre alpin fumé, réduction de Barolo et truffe blanche d’Alba.',
+            price: '€55,00',
+          },
+          {
+            name: 'Wagyu A5 & Fumée des Bois',
+            description:
+              'Faux-filet de Wagyu Miyazaki A5, jus de myrtilles sauvages fermentées et textures de racines d’hiver.',
+            price: '€75,00',
+          },
+        ],
+      },
+    ],
+  },
   th: {
     hubTitlePrefix: 'ศูนย์รวม',
     hubTitleAccent: 'ศาสตร์แห่งอาหาร',
@@ -646,11 +791,11 @@ function getInitialLanguage(): Language {
   if (typeof window !== 'undefined') {
     const params = new URLSearchParams(window.location.search);
     const urlLang = params.get('lang')?.toLowerCase();
-    if (urlLang === 'it' || urlLang === 'en' || urlLang === 'es' || urlLang === 'th') {
+    if (urlLang === 'it' || urlLang === 'en' || urlLang === 'es' || urlLang === 'fr' || urlLang === 'th') {
       return urlLang as Language;
     }
     const saved = localStorage.getItem('ristorante_lang')?.toLowerCase();
-    if (saved === 'it' || saved === 'en' || saved === 'es' || saved === 'th') {
+    if (saved === 'it' || saved === 'en' || saved === 'es' || saved === 'fr' || saved === 'th') {
       return saved as Language;
     }
   }
@@ -697,7 +842,7 @@ export default function App() {
 
   const toggleLanguage = () => {
     setLang((prev) => {
-      const order: Language[] = ['it', 'en', 'es', 'th'];
+      const order: Language[] = ['it', 'en', 'es', 'fr', 'th'];
       const next = order[(order.indexOf(prev) + 1) % order.length];
       try {
         localStorage.setItem('ristorante_lang', next);
